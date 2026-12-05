@@ -28,3 +28,9 @@
 
 ### 1.0.6
 - use Solid Queue for background email sends in production
+
+### 1.1.0
+- Switch to PostgreSQL for database engine.
+
+### 1.1.1
+- Minor icon tweaks
